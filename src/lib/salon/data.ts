@@ -1,0 +1,87 @@
+import type { SalonService, SalonStylist } from "./types";
+
+export const SALON_SERVICES: SalonService[] = [
+    {
+        id: "haircut",
+        name: "Signature Haircut",
+        category: "Hair",
+        description: "A personalised haircut designed around your face shape and style.",
+        duration: 60,
+        price: 1800,
+        image: "https://images.unsplash.com/photo-1562322140-8baeececf3df",
+        popular: true,
+    },
+    {
+        id: "hair-colour",
+        name: "Luxury Hair Colour",
+        category: "Hair",
+        description: "Beautiful dimensional colour with a tailored finishing service.",
+        duration: 150,
+        price: 4500,
+        image: "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f",
+        popular: true,
+    },
+    {
+        id: "hair-spa",
+        name: "Nourishing Hair Ritual",
+        category: "Hair",
+        description: "A restorative treatment for softer, healthier-looking hair.",
+        duration: 75,
+        price: 2200,
+        image: "https://images.unsplash.com/photo-1519699047748-de8e457a634e",
+    },
+    {
+        id: "facial",
+        name: "Radiance Facial",
+        category: "Skin",
+        description: "A refreshing facial experience tailored to your skin needs.",
+        duration: 60,
+        price: 2500,
+        image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881",
+    },
+    {
+        id: "manicure",
+        name: "Classic Manicure",
+        category: "Nails",
+        description: "Careful nail shaping, cuticle care and a polished finish.",
+        duration: 45,
+        price: 1200,
+        image: "https://images.unsplash.com/photo-1604654894610-df63bc536371",
+    },
+    {
+        id: "makeup",
+        name: "Event Makeup",
+        category: "Makeup",
+        description: "A refined makeup look for celebrations and special occasions.",
+        duration: 90,
+        price: 3500,
+        image: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2",
+    },
+];
+
+export const SALON_STYLISTS: SalonStylist[] = [
+    {
+        id: "anaya",
+        name: "Anaya Kapoor",
+        role: "Creative Hair Director",
+        experience: "10 years experience",
+        image: "https://images.unsplash.com/photo-1580489944761-15a19d654956",
+        specialties: ["Haircuts", "Hair Colour", "Styling"],
+    },
+    {
+        id: "meera",
+        name: "Meera Khanna",
+        role: "Senior Skin Specialist",
+        experience: "8 years experience",
+        image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb",
+        specialties: ["Facials", "Skin Care", "Glow Rituals"],
+    },
+    {
+        id: "sana",
+        name: "Sana Mehta",
+        role: "Makeup Artist",
+        experience: "7 years experience",
+        image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1",
+        specialties: ["Makeup", "Bridal", "Events"],
+    },
+];
